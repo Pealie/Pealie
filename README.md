@@ -1,5 +1,7 @@
 ## Independent research
 
+[AI-assisted research methods](https://github.com/Pealie/Pealie/blob/main/RESEARCH_METHODS.md) · How candidate proofs were tested and what the acoustic trials established.
+
 ### Sharp Dyads · zeros of the Riemann zeta function
 
 [Sharp Dyads VI](https://pealie.github.io/sharp-dyads-vi/) uses a single certificate for two results. The lower limiting proportions are at least **85.7632%** for distinct zeros on the critical line and **71.5265%** for simple zeros. Both proportions count all non-trivial zeros with multiplicity in the denominator.
