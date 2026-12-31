@@ -8,6 +8,10 @@
 
 Lean and nanoda [verified both proofs](https://github.com/Pealie/sharp-dyads-vi/blob/main/Reproducibility.md#3-public-evidence) on 30 December 2026.
 
+Bei Yi [credited and reused Neil Thomson’s midpoint argument](https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/proof/Solution.lean#L1-L6) from *Sharp Dyads II* in a [verified improvement to the distinct-zero bound](https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/verification/attestation.json#L15-L30) on 22 December 2026.
+
+[**Prime-Pair chronology, August–December 2026**](https://github.com/Pealie/Pealie/blob/main/PRIME_PAIR_CHRONOLOGY.md)
+
 **Earlier preprints** · [Sharp Dyads](https://pealie.github.io/sharp-dyads/) · [Sharp Dyads II](https://pealie.github.io/sharp-dyads-ii/) · [Sharp Dyads III](https://pealie.github.io/sharp-dyads-iii/)
 
 ### Active noise cancellation on the DE10-Nano
