@@ -4,7 +4,13 @@ Accepting only changes that improved the score in isolation would have ruled out
 
 ## Research direction and AI assistance
 
-Neil Thomson directed the Prime-Pair research programme, set its priorities and authorised submissions as **N Thomson (@Pealie)**. The [preprint](https://github.com/Pealie/sharp-dyads-vi/blob/f245485d53e6bdc57e2212cd62c00a3eeb9aa7d7/Sharp_Dyads_VI.tex#L377-L378) credits ChatGPT and Codex with assistance in the mathematics, numerical search, Lean formalisation, arithmetic checks and writing.
+Neil Thomson began the Prime-Pair research programme in August 2026 with a question about the Riemann zeta function. Could sharper estimates for correlations between primes raise the lower bound on the proportion of simple zeros? He calculated how strong those estimates would have to be. When the proposed estimates fell short, he pursued a second approach based on the spacing of neighbouring zeros.
+
+Thomson is the author of the *Sharp Dyads* preprints. In [Sharp Dyads II](https://github.com/Pealie/sharp-dyads-ii/blob/9ed7207ded3a3801f9ff928093cde9cd714588d5/companion/Sharp_Dyads_II_Distinct.tex#L81-L100), he retained Yi Liu’s 24 detectors and tightened the error bound. A zero can be simple, double or of higher multiplicity. Thomson’s midpoint argument uses the fact that these cases are mutually exclusive to obtain one residual estimate across all three. [Bei Yi’s subsequent Lean proof](https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/proof/Solution.lean#L1-L6) explicitly credits and reuses this argument.
+
+In [Sharp Dyads III](https://github.com/Pealie/sharp-dyads-iii/blob/0ab6686dde8fa05a64d108cc8175baf8b5d854c1/Sharp_Dyads_III.tex#L223-L241), Thomson compared three ways of organising the midpoint calculation in Lean. He timed each version once locally. For this component, the combined Lean and nanoda replay time fell from 347.569 seconds for the original 14 segments to 251.421 seconds for the revised 28 segments, a reduction of 27.66%.
+
+Thomson submits his proofs as **N Thomson (@Pealie)**. As [documented in Sharp Dyads VI](https://github.com/Pealie/sharp-dyads-vi/blob/f245485d53e6bdc57e2212cd62c00a3eeb9aa7d7/Sharp_Dyads_VI.tex#L377-L378), he used ChatGPT and Codex to develop mathematical arguments, search for numerical improvements, formalise proofs in Lean, check arithmetic and draft the manuscripts.
 
 Thomson allowed a 30-minute margin within the verifier’s three-hour limit, setting a target of 9,000 seconds. The [recorded stages](https://github.com/Pealie/sharp-dyads-vi/blob/f245485d53e6bdc57e2212cd62c00a3eeb9aa7d7/Sharp_Dyads_VI.tex#L345-L356) on the successful runs totalled 9,071 seconds for simple zeros and 9,377 for distinct zeros. These totals exclude queueing and earlier attempts. Both proofs passed, although each used part of the intended margin.
 
