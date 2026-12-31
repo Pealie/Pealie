@@ -8,7 +8,11 @@
 
 Lean and nanoda [verified both proofs](https://github.com/Pealie/sharp-dyads-vi/blob/main/Reproducibility.md#3-public-evidence) on 30 December 2026.
 
-Bei Yi [credited and reused Neil Thomson’s midpoint argument](https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/proof/Solution.lean#L1-L6) from *Sharp Dyads II* in a [verified improvement to the distinct-zero bound](https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/verification/attestation.json#L15-L30) on 22 December 2026.
+**Use in subsequent proofs**
+
+[Bei Yi](https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/proof/Solution.lean#L1-L6) used Neil Thomson’s midpoint argument from *Sharp Dyads II* to [improve the distinct-zero bound](https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/verification/attestation.json#L15-L30). [Sofia de la Cerda](https://github.com/josusanmartin/riemann/blob/0dca5b66c86afd541ddf8fe59a2cfdde49710a9d/submissions/distinct-k30-dual-gram-midpoint-v2/proof/Solution.lean#L4-L12) credited Thomson’s estimates in [six verified submissions across four tracks](https://github.com/Pealie/Pealie/blob/main/PRIME_PAIR_CHRONOLOGY.md#subsequent-proofs).
+
+[Rafał Wiktorowicz](https://github.com/josusanmartin/riemann/blob/8d5eb5d776e352d016598d1630fdf4b3bedb53fd/submissions/novarax-z4265-simple-zeros-v2/proof/Solution.lean#L1-L8) adapted the simple-zero targets from *Sharp Dyads II*. [Murray Batchelor](https://github.com/josusanmartin/riemann/blob/bb0ea2905800969565c179947869c7ea44aad84a/submissions/batchelor-ig-227-simple-v1/submission.json#L19) retained a matrix factor from *Sharp Dyads V* and improved the simple-zero bound.
 
 [**Prime-Pair chronology, August–December 2026**](https://github.com/Pealie/Pealie/blob/main/PRIME_PAIR_CHRONOLOGY.md)
 
